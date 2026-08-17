@@ -29,7 +29,7 @@
     "@tanstack/react-query": "^5.101.2",
     "@tanstack/react-query-persist-client": "^5.101.2",
     "@types/uuid": "^9.0.4",
-    "axios": "^1.5.1",
+    "axios": "^1.18.0",
     "date-fns": "^2.30.0",
     "expo": "^57.0.1",
     "expo-apple-authentication": "~57.0.0",
@@ -51,7 +51,7 @@
     "fp-ts": "^2.16.1",
     "immer": "^10.1.1",
     "io-ts": "^2.2.20",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "promise": "^8.3.0",
     "react": "19.2.3",
     "react-native": "0.86.0",
@@ -74,7 +74,7 @@
     "react-native-toast-message": "^2.3.3",
     "react-native-worklets": "0.10.0",
     "rxjs": "^7.8.2",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "zustand": "^5.0.5"
   },
   "devDependencies": {
